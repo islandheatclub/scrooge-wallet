@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "digi-bank-26384",
+          "appId": "1:535459240802:android:8abacf2df2703f5de1aa3b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "digi-bank-26384",
+          "appId": "1:535459240802:ios:c639d246ba901733e1aa3b",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "digi-bank-26384",
+          "configurations": {
+            "android": "1:535459240802:android:8abacf2df2703f5de1aa3b",
+            "ios": "1:535459240802:ios:c639d246ba901733e1aa3b"
+          }
+        }
+      }
+    }
+  }
+}
