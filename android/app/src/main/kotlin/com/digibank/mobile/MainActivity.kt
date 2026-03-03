@@ -1,4 +1,4 @@
-package com.digibank.mobile
+package com.scroogewallet.mobile
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

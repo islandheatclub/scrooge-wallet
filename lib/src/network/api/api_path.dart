@@ -1,6 +1,6 @@
 class ApiPath {
   // Common Endpoints
-  static const String baseUrl = 'https://your_domain.com/api';
+  static const String baseUrl = 'https://scroogews.com/api';
 
   // Common Endpoints
   static const String countriesEndpoint = '/get-countries';

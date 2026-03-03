@@ -38,20 +38,20 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBIYWCgSTrcZM7Iq-dVM4_j9FRpZQaI_Ws',
-    appId: '1:535459240802:android:8abacf2df2703f5de1aa3b',
-    messagingSenderId: '535459240802',
-    projectId: 'digi-bank-26384',
-    storageBucket: 'digi-bank-26384.firebasestorage.app',
+    apiKey: 'AIzaSyChhIp7b_jvaMmktGjMDxUnL9KWIsECE6s',
+    appId: '1:411258620433:android:81dd08259d5e725b42ffb0',
+    messagingSenderId: '411258620433',
+    projectId: 'scrooge-wallet-8e866',
+    storageBucket: 'scrooge-wallet-8e866.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyDblvwDlNqEWblcSXBK9ywjszNZSziG1Jg',
-    appId: '1:535459240802:ios:c639d246ba901733e1aa3b',
-    messagingSenderId: '535459240802',
-    projectId: 'digi-bank-26384',
-    storageBucket: 'digi-bank-26384.firebasestorage.app',
-    iosBundleId: 'com.digibank.mobile',
+    apiKey: 'AIzaSyChhIp7b_jvaMmktGjMDxUnL9KWIsECE6s',
+    appId: '1:411258620433:android:81dd08259d5e725b42ffb0',
+    messagingSenderId: '411258620433',
+    projectId: 'scrooge-wallet-8e866',
+    storageBucket: 'scrooge-wallet-8e866.firebasestorage.app',
+    iosBundleId: 'com.scroogewallet.mobile',
   );
 
 }

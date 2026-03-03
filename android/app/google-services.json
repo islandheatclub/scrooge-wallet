@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "535459240802",
-    "project_id": "digi-bank-26384",
-    "storage_bucket": "digi-bank-26384.firebasestorage.app"
+    "project_number": "411258620433",
+    "project_id": "scrooge-wallet-8e866",
+    "storage_bucket": "scrooge-wallet-8e866.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:535459240802:android:8abacf2df2703f5de1aa3b",
+        "mobilesdk_app_id": "1:411258620433:android:81dd08259d5e725b42ffb0",
         "android_client_info": {
-          "package_name": "com.digibank.mobile"
+          "package_name": "com.scroogewallet.mobile"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyBIYWCgSTrcZM7Iq-dVM4_j9FRpZQaI_Ws"
+          "current_key": "AIzaSyChhIp7b_jvaMmktGjMDxUnL9KWIsECE6s"
         }
       ],
       "services": {

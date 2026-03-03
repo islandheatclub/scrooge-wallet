@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "com.digibank.mobile"
+    namespace = "com.scroogewallet.mobile"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = "27.0.12077973"
 
@@ -21,7 +21,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.digibank.mobile"
+        applicationId = "com.scroogewallet.mobile"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = 1
